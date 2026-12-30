@@ -14,7 +14,7 @@ public class StaffService : IStaffService
 {
     private readonly List<StaffEntity> staffEntities = [
         new StaffEntity() {name = "Joshua", function = "Consultant", secret = "Random Secret"},
-        new StaffEntity() {name = "April", function = "Admin", secret = "Random Secret 2"}
+        
     ];
 
 

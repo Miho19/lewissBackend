@@ -1,0 +1,13 @@
+{
+    "pricingSchedule": [
+        {"name": "kinetics-roller-blockout-lightfiltering-pricing-schedule", "value": "01VFVMOAGZEEB7JDTD7ZGZ5BJT2A4P6X7M"},
+        {"name": "kinetics-roller-sunscreen-pricing-schedule", "value": "01VFVMOABN3IZBHUHWK5D3GJ7VFKUZAHJL"},
+        {"name": "kinetics-cellular-pricing-schedule.json", "value": "01VFVMOAHWC4LUAIEQDJC3ZSVTJ2Y65NY7"}
+    ],
+
+    "accessoriesPricingSchedule": [
+        {"name": "kinetics-accessories-pricing-schedule.json", "value": "01VFVMOADECMGAUDSXGVC2RRRUE62FC5XM"}
+    ]
+        
+    
+}
